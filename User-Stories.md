@@ -29,9 +29,13 @@
 ## User Profile Page
   * As a logged-in user, I expect to have a profile page where I can view:
     * My personal info, including my:
+      * Full name
       * Biography
-      * Tasker status
-      * 
+      * Location
+      * Average Rating
+      * Reviews
+      * Task Completed
+    * Can edit my personal info
 
 ## Demo User
 
@@ -47,5 +51,15 @@
     * I can log out of my account and be redirected to `/`.
       * So that I can easily log out to keep my information secure.
 
+## Tasks 
+* As a logged in user, I can create, edit, view and delete tasks
+  * As the creator of the task, I will be able to edit and delete it.
+  * After I delete my task, I will be redirected to `/tasks`
+* As a logged out user, I will be able to view all tasks.
+  
+
+## Reviews
+* As a logged in user, I can leave a review on a person's profile if they have completed a task for me
+  * As the creator of the review, I will be able to edit and delete my review.
 
 
