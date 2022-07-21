@@ -5,28 +5,19 @@
 * Users can login as a demo user to access full site features
 * Logged in users can logout
 * Only logged in users will have full access to all features
-* Logged in users can become a "tasker" and complete tasks
-* Logged in users have a profile page where they can change their "tasker" status
+* Logged in users have a profile page where they can edit their personal info
 
 ## Tasks
 * Logged in users can create tasks
+* Logged in users can update or delete their own tasks
 * All users can view tasks on landing page
-* Logged in users can update or delete tasks
-* Poster can delete task thats booked and notify tasker with notice
-
-## Bookings
-* User's tasks can be booked by any tasker
-* Tasker can see their upcoming tasks on their profile page
-* Poster can view who has booked their job on profile page
-* Tasker can cancel/delete booking with notice
-* Users can book a specific person
 
 ## Reviews
-* Tasker and Poster can review eachother after booking is complete
+* Tasker and Poster can review each other after booking is complete
 * Users can view reviews on profile page
 * Poster and tasker can update their reviews
 * Poster and tasker can delete their reviews
 
-## Search Bar
-
-## Payments
+## Tags
+* All users can view tasks sorted by their tags
+* A task can have multiple tags attached to it 
