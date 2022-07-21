@@ -8,10 +8,8 @@ store = {
     }
   },
   tags: {
-    tasks: {
-      taskId: {
-        taskData
-      }
+    tagId: {
+      tasks: [array_of_tasks]
     }
   },
   reviews: {
