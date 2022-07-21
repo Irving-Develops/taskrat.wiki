@@ -1,1 +1,8 @@
-test
+store = {
+  session: {},
+  tasks: {
+    taskId: {
+     
+    }
+  }
+}
