@@ -1,4 +1,5 @@
-`store = {
+```
+store = {
   session: {},
   tasks: {
     taskId: {
@@ -18,4 +19,5 @@
       reviewData
     }
   }
-}`
+}
+```
