@@ -24,5 +24,6 @@
 * On the edit task form users can update/delete tags from their task
 
 ## Profile Page
-* Users can edit their personal info on their profile page
+* Users can edit their account on their profile page
+* Users can view their reviews and tasks on their profile page
 * Users can see other users profile pages
