@@ -13,11 +13,12 @@
 * All users can view tasks on landing page
 
 ## Reviews
-* Tasker and Poster can review each other after booking is complete
+* Users can review tasker who completed their task
 * Users can view reviews on profile page
-* Poster and tasker can update their reviews
-* Poster and tasker can delete their reviews
+* Users can update their reviews
+* Users can delete their reviews
 
 ## Tags
 * All users can view tasks sorted by their tags
 * A task can have multiple tags attached to it 
+* On the edit task form users can update/delete tags from their task
