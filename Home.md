@@ -22,3 +22,7 @@
 * All users can view tasks sorted by their tags
 * A task can have multiple tags attached to it 
 * On the edit task form users can update/delete tags from their task
+
+## Profile Page
+* Users can edit their personal info on their profile page
+* Users can see other users profile pages
